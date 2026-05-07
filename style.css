@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.busca {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.busca input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.busca button {
+    padding: 12px 20px;
+    background-color: #5b53f8;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.busca button:hover {
+    opacity: 0.9;
+}
+
+.filtros {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.filtro {
+    padding: 8px 16px;
+    border: 2px solid #5b53f8;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.2s;
+}
+
+.filtro.ativo {
+    background-color: #5b53f8;
+}
+
+#lista-tarefas {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tarefa {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+}
+
+.tarefa.concluida span {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.tarefa span {
+    flex: 1;
+    font-size: 1rem;
+}
+
+.tarefa button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.tarefa button:hover {
+    transform: scale(1.2);
+    color: #5b53f8;
+}
+
+.tarefa input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+#vazio {
+    text-align: center;
+    color: #aaa;
+    margin-top: 20px;
+    display: none;
+}
